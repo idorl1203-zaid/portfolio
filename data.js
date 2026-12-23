@@ -89,7 +89,7 @@ const GH = "https://github.com/idorl1203-zaid/";
 window.PROJECTS = [
   {
     id: "investiq", featured: true, cats: ["apps"], status: "store", phone: true,
-    icon: "assets/img/icon-investiq.webp", accent: "#22c55e",
+    icon: "assets/img/icon-investiq.webp", accent: "#7f9a35",
     images: ["investiq-1", "investiq-2", "investiq-3", "investiq-4"],
     stack: ["Next.js 16", "React 19", "Capacitor", "Clerk", "Neon Postgres", "Drizzle", "Tailwind v4"],
     links: [
@@ -125,7 +125,7 @@ window.PROJECTS = [
   },
   {
     id: "codrive", featured: true, cats: ["apps"], status: "store", phone: true,
-    icon: "assets/img/icon-codrive.webp", accent: "#3b82f6",
+    icon: "assets/img/icon-codrive.webp", accent: "#8a8a3c",
     images: ["codrive-1", "codrive-2", "codrive-3"],
     stack: ["Expo SDK 56", "React Native", "TypeScript", "Supabase", "Apple Maps", "Google Directions"],
     links: [{ type: "appStore", url: "https://apps.apple.com/app/id6805952509" }],
@@ -156,7 +156,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "stock", cats: ["trading", "agents"], status: "local", accent: "#d4af37",
+    id: "stock", cats: ["trading", "agents"], status: "local", accent: "#d9a441",
     images: ["stock-1", "stock-2"],
     stack: ["Next.js 16", "Claude Sonnet (vision)", "Clerk", "Upstash Redis", "Yahoo Finance", "Brave Search"],
     links: [{ type: "github", url: GH + "stock-analyzer" }],
@@ -185,7 +185,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "dirabot", cats: ["agents"], status: "local", accent: "#8b5cf6",
+    id: "dirabot", cats: ["agents"], status: "local", accent: "#a5582a",
     images: ["dirabot-1"],
     stack: ["Python", "Playwright", "FastAPI", "WebSocket", "SQLite", "Gemini", "Telegram Bot"],
     links: [{ type: "github", url: GH + "dirabot" }],
@@ -214,7 +214,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "trader", cats: ["trading", "agents"], status: "cloud", accent: "#f97316",
+    id: "trader", cats: ["trading", "agents"], status: "cloud", accent: "#c8902e",
     images: ["trader-1"],
     stack: ["Claude Opus & Sonnet", "Claude Code Routines", "Python", "Alpaca API", "GitHub Actions", "Telegram"],
     links: [],
@@ -243,7 +243,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "crm", cats: ["agents", "web"], status: "local", accent: "#6366f1",
+    id: "crm", cats: ["agents", "web"], status: "local", accent: "#6b7a2a",
     images: ["crm-1"],
     stack: ["Next.js 16", "Google Places API", "Gemini", "Neon Postgres", "Resend", "Twilio"],
     links: [{ type: "github", url: GH + "digitech-crm" }],
@@ -272,7 +272,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "agents", cats: ["trading", "agents"], status: "local", accent: "#06b6d4",
+    id: "agents", cats: ["trading", "agents"], status: "local", accent: "#b07a3a",
     images: ["agents-1"],
     stack: ["Next.js 16", "AI SDK", "Claude Sonnet & Haiku", "SQLite", "Alpaca API", "Finnhub"],
     links: [{ type: "github", url: GH + "investment-agents" }],
@@ -301,7 +301,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "pichman", cats: ["web"], status: "dev", accent: "#c2410c",
+    id: "pichman", cats: ["web"], status: "dev", accent: "#c9775a",
     images: ["pichman-1", "pichman-2"],
     stack: ["Next.js 16", "React 19", "Supabase", "Row-Level Security", "Tailwind v4"],
     links: [{ type: "showcase", url: GH + "pichman-showcase" }],
