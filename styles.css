@@ -14,8 +14,8 @@
   --nav-bg: rgba(247, 243, 236, .74);
   --shadow: 0 2px 6px rgba(60,45,15,.05), 0 12px 40px rgba(60,45,15,.08);
   --shadow-hover: 0 4px 12px rgba(60,45,15,.08), 0 24px 60px rgba(60,45,15,.14);
-  --grad: linear-gradient(90deg, #5f7224 0%, #c8902e 55%, #b0522a 100%);
-  --glow: radial-gradient(closest-side, rgba(214,160,62,.30), rgba(122,128,48,.16) 55%, transparent);
+  --grad: linear-gradient(90deg, #6a8436 0%, #8f7a48 50%, #7a5538 100%);
+  --glow: radial-gradient(closest-side, rgba(176,140,96,.26), rgba(150,170,100,.18) 55%, transparent);
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -29,15 +29,15 @@
     --text-2: #bcb39c;
     --text-3: #918870;
     --line: rgba(240, 220, 170, .10);
-    --link: #e2b456;
-    --btn: #d9a441;
-    --btn-hover: #e6b552;
+    --link: #b9c886;
+    --btn: #a9b874;
+    --btn-hover: #b8c684;
     --btn-text: #1a1408;
     --nav-bg: rgba(18, 17, 12, .74);
     --shadow: 0 0 0 1px rgba(240,220,170,.07);
-    --shadow-hover: 0 0 0 1px rgba(226,180,86,.22), 0 24px 60px rgba(0,0,0,.6);
-    --grad: linear-gradient(90deg, #a8b84c 0%, #e3b04b 55%, #d9773f 100%);
-    --glow: radial-gradient(closest-side, rgba(217,164,65,.22), rgba(120,128,46,.12) 55%, transparent);
+    --shadow-hover: 0 0 0 1px rgba(185,200,134,.22), 0 24px 60px rgba(0,0,0,.6);
+    --grad: linear-gradient(90deg, #b9c886 0%, #c8a982 50%, #a98264 100%);
+    --glow: radial-gradient(closest-side, rgba(176,140,96,.20), rgba(150,170,100,.12) 55%, transparent);
     color-scheme: dark;
   }
 }
@@ -129,7 +129,7 @@ html[dir="rtl"] .btn-link:hover .chev { transform: scaleX(-1) translateX(3px); }
 .tile {
   background:
     radial-gradient(ellipse 70% 55% at 50% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
-    radial-gradient(ellipse 60% 50% at 50% 100%, color-mix(in srgb, #c8902e 12%, transparent), transparent 75%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, color-mix(in srgb, #a07c56 14%, transparent), transparent 75%),
     var(--bg-alt);
   box-shadow: inset 0 0 0 1px var(--line);
   border-radius: var(--radius); overflow: hidden;
@@ -165,7 +165,7 @@ html[dir="rtl"] .btn-link:hover .chev { transform: scaleX(-1) translateX(3px); }
   margin-bottom: 16px;
 }
 .status-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--dot, #7f9a35); }
-.status-pill[data-s="dev"] { --dot: #d9a441; }
+.status-pill[data-s="dev"] { --dot: #b8956a; }
 .status-pill[data-s="local"] { --dot: #8c836c; }
 .status-pill[data-s="cloud"] { --dot: #c0612f; }
 
@@ -234,7 +234,7 @@ html[dir="rtl"] .btn-link:hover .chev { transform: scaleX(-1) translateX(3px); }
   margin-top: 100px;
   background:
     radial-gradient(ellipse 50% 40% at 85% 10%, color-mix(in srgb, #7a8a2e 14%, transparent), transparent 70%),
-    radial-gradient(ellipse 45% 40% at 10% 90%, color-mix(in srgb, #b0522a 10%, transparent), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 10% 90%, color-mix(in srgb, #8a6446 12%, transparent), transparent 70%),
     var(--bg-alt);
 }
 .about-inner { max-width: 1080px; margin: 0 auto; padding: 110px 22px; }

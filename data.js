@@ -156,7 +156,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "stock", cats: ["trading", "agents"], status: "local", accent: "#d9a441",
+    id: "stock", cats: ["trading", "agents"], status: "local", accent: "#b39466",
     images: ["stock-1", "stock-2"],
     stack: ["Next.js 16", "Claude Sonnet (vision)", "Clerk", "Upstash Redis", "Yahoo Finance", "Brave Search"],
     links: [{ type: "github", url: GH + "stock-analyzer" }],
@@ -214,7 +214,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "trader", cats: ["trading", "agents"], status: "cloud", accent: "#c8902e",
+    id: "trader", cats: ["trading", "agents"], status: "cloud", accent: "#9aab5e",
     images: ["trader-1"],
     stack: ["Claude Opus & Sonnet", "Claude Code Routines", "Python", "Alpaca API", "GitHub Actions", "Telegram"],
     links: [],
@@ -272,7 +272,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "agents", cats: ["trading", "agents"], status: "local", accent: "#b07a3a",
+    id: "agents", cats: ["trading", "agents"], status: "local", accent: "#8c6a4a",
     images: ["agents-1"],
     stack: ["Next.js 16", "AI SDK", "Claude Sonnet & Haiku", "SQLite", "Alpaca API", "Finnhub"],
     links: [{ type: "github", url: GH + "investment-agents" }],
