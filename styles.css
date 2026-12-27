@@ -1,27 +1,27 @@
 /* ───────── Tokens (iris palette: pale sage rim → honey hazel → warm brown core) ───────── */
 :root {
-  --bg: #5c6b34;
-  --bg-alt: rgba(236, 226, 206, .62);
-  --card: rgba(255, 251, 244, .84);
-  --card-solid: #fbf6ec;
+  --bg: #4f5d2c;
+  --bg-alt: rgba(214, 198, 166, .55);
+  --card: rgba(234, 222, 198, .86);
+  --card-solid: #e8dbc1;
   --text: #0b0704;
   --text-2: #2e2116;
   --text-3: #574535;
-  --line: rgba(80, 50, 25, .12);
+  --line: rgba(60, 40, 18, .16);
   --link: #3a2410;
   --btn: #2a1a0e;
   --btn-hover: #3d2715;
   --btn-text: #fdf8ef;
-  --nav-bg: rgba(243, 239, 227, .72);
+  --nav-bg: rgba(196, 190, 150, .78);
   --shadow: 0 2px 6px rgba(70,40,15,.05), 0 12px 40px rgba(70,40,15,.09);
   --shadow-hover: 0 4px 12px rgba(70,40,15,.08), 0 24px 60px rgba(70,40,15,.16);
   --grad: linear-gradient(90deg, #4f5d2c 0%, #5e3f24 38%, #3e2614 50%, #5e3f24 62%, #4f5d2c 100%);
   --glow: radial-gradient(closest-side, rgba(150,100,60,.22), rgba(190,160,110,.14) 55%, transparent);
   /* the iris: warm brown pupil-side core, honey ring, light sage-ivory rim */
-  --iris-core: #b4895e;
-  --iris-mid: #d4b890;
-  --iris-ring: #b4ba88;
-  --iris-rim: #5c6b34;
+  --iris-core: #a27852;
+  --iris-mid: #c2a379;
+  --iris-ring: #98a26c;
+  --iris-rim: #4f5d2c;
   --iris-fiber: rgba(110, 70, 35, .014);
   --iris-w: 66%; --iris-h: 62%;
   --radius: 28px;
