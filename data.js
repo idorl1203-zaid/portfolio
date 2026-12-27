@@ -191,7 +191,7 @@ window.PROJECTS = [
     links: [{ type: "github", url: GH + "dirabot" }],
     code: "public",
     he: {
-      name: "DiraBot",
+      name: "סוכן דירות",
       tagline: "הדירה הבאה מגיעה אליך.",
       summary: "סוכן שסורק מודעות שכירות ביד2 כל כמה שעות, מדרג כל דירה לפי הקריטריונים שלך ושולח לטלגרם רק את מה ששווה לראות.",
       highlights: [
@@ -202,7 +202,7 @@ window.PROJECTS = [
       ],
     },
     en: {
-      name: "DiraBot",
+      name: "Apartment Agent",
       tagline: "Your next apartment finds you.",
       summary: "An agent that scans Israeli rental listings every few hours, scores each apartment against your criteria and sends only the ones worth seeing to Telegram.",
       highlights: [
@@ -272,60 +272,67 @@ window.PROJECTS = [
     },
   },
   {
-    id: "agents", cats: ["trading", "agents"], status: "local", accent: "#8c6a4a",
-    images: ["agents-1"],
-    stack: ["Next.js 16", "AI SDK", "Claude Sonnet & Haiku", "SQLite", "Alpaca API", "Finnhub"],
-    links: [{ type: "github", url: GH + "investment-agents" }],
-    code: "public",
-    he: {
-      name: "Investment Agents",
-      tagline: "ועדת השקעות של 7 סוכני AI.",
-      summary: "שבעה סוכנים עם אישיות ותפקיד — חדשות, ערך, טכני, צמיחה, מאקרו, סיכון ומנהל תיק — מתדיינים על כל מניה ומחליטים יחד BUY / SELL / HOLD.",
-      highlights: [
-        "דיון רב-סוכני עם סינתזה, ציון ביטחון ונימוק מלא לכל החלטה",
-        "ביצוע אוטומטי בפקודות bracket ב-Alpaca (paper) עם ניהול סיכונים",
-        "מצב אוטונומי עם סריקת שוק, backtest ו-attribution לכל סוכן",
-        "דחיסת הקשר עם Haiku שחוסכת כ-70% מעלות הקריאות",
-      ],
-    },
-    en: {
-      name: "Investment Agents",
-      tagline: "An investment committee of 7 AI agents.",
-      summary: "Seven agents with distinct roles — news, value, technical, growth, macro, risk and portfolio manager — debate every ticker and jointly decide BUY / SELL / HOLD.",
-      highlights: [
-        "Multi-agent debate with synthesis, a confidence score and full reasoning per decision",
-        "Automatic execution with Alpaca bracket orders (paper) and risk controls",
-        "Autonomous mode with market scanning, backtesting and per-agent attribution",
-        "Context compression with Haiku, cutting call costs by ~70%",
-      ],
-    },
-  },
-  {
-    id: "pichman", cats: ["web"], status: "dev", accent: "#c9775a",
+    id: "pichman", cats: ["web"], status: "live", accent: "#c9775a",
     images: ["pichman-1", "pichman-2"],
     stack: ["Next.js 16", "React 19", "Supabase", "Row-Level Security", "Tailwind v4"],
-    links: [{ type: "showcase", url: GH + "pichman-showcase" }],
+    links: [
+      { type: "visit", url: "https://lone-soldiers-home.vercel.app" },
+      { type: "showcase", url: GH + "pichman-showcase" },
+    ],
     code: "private",
     he: {
-      name: "Pichman",
+      name: "יש לכם בית",
       tagline: "המקום שבו כל חייל מרגיש בבית.",
       summary: "מערכת ניהול לבית לחיילים בודדים — מחברת בין חיילים, מתנדבים והנהלה: אירועים, שיבוץ, בקשות, מסמכים וחוזים, במקום אחד ומאובטח.",
       highlights: [
         "הרשאות לפי תפקיד (חייל / מתנדב / מנהל / אורח) עם אישור ידני ו-RLS במסד הנתונים",
         "לוח אירועים עם נראות לפי קהל — חיילים, מתנדבים או ציבורי",
         "כרטיס חייל ואזור אישי עם מסמכים וחוזים",
+        "ניהול כספים עם חיבור ישיר לבנק: סנכרון תנועות יומי, סעיפי תקציב ושיוך זיכויים",
         "שתי שפות עיצוב: חם וקהילתי / צבאי מודרני, עם מתג",
       ],
     },
     en: {
-      name: "Pichman",
+      name: "Yesh Lachem Bayit",
       tagline: "Where every soldier feels at home.",
       summary: "A management system for a lone-soldiers home — connecting soldiers, volunteers and staff: events, scheduling, requests, documents and contracts in one secure place.",
       highlights: [
         "Role-based access (soldier / volunteer / manager / guest) with manual approval and database RLS",
         "Events board with audience-based visibility — soldiers, volunteers or public",
         "Soldier profile and personal area with documents and contracts",
+        "Finance module with a direct bank connection: daily transaction sync, budget lines and credit matching",
         "Two design languages — warm & communal / modern military — with a toggle",
+      ],
+    },
+  },
+  {
+    id: "shayzen", cats: ["web"], status: "live", accent: "#a0705a",
+    images: ["shayzen-1", "shayzen-2"],
+    stack: ["Next.js 16", "React 19", "Supabase Postgres", "three.js", "Vercel"],
+    links: [{ type: "visit", url: "https://shayzen-yoga.vercel.app" }],
+    code: "private",
+    he: {
+      name: "Shayzen Yoga",
+      tagline: "סטודיו יוגה שמנהל את עצמו.",
+      summary: "אתר וסטודיו דיגיטלי למורת יוגה בתל אביב — הרשמה לשיעורים וכרטיסיות, אזור לקוחות, ו-CRM מלא לניהול הסטודיו, עם מצב עריכה שמאפשר לה לשנות את האתר בעצמה.",
+      highlights: [
+        "הזמנת שיעור ניסיון או שיעור בודד בלי חשבון, וכרטיסיות עם מעקב יתרה",
+        "אזור לקוחות עם לוח שיעורים חודשי, ביטול לפי מדיניות, ותזכורות ליומן (ICS)",
+        "CRM לבעלת הסטודיו: לקוחות, תשלומים (ביט / העברה / מזומן) וזיכויים",
+        "מצב עריכה ויזואלי: טקסטים, תמונות, צבעים, סדר מקטעים וגרירה עם קווי יישור",
+        "מזרן יוגה תלת-ממדי ריאליסטי שנפרש בגלילה (three.js)",
+      ],
+    },
+    en: {
+      name: "Shayzen Yoga",
+      tagline: "A yoga studio that runs itself.",
+      summary: "A website and digital studio for a Tel Aviv yoga teacher — class and pass booking, a client area and a full studio CRM, with an edit mode that lets her change the site herself.",
+      highlights: [
+        "Book a trial or single class without an account, plus class passes with balance tracking",
+        "Client area with a monthly schedule, policy-based cancellation and calendar reminders (ICS)",
+        "Studio CRM: clients, payments (Bit / transfer / cash) and refunds",
+        "Visual edit mode: texts, photos, colours, section order and drag-to-place with alignment guides",
+        "A realistic 3D yoga mat that unrolls on scroll (three.js)",
       ],
     },
   },
