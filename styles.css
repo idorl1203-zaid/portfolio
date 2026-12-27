@@ -1,25 +1,40 @@
 /* ───────── Tokens (olive background, sand cards, near-black text) ───────── */
 :root {
-  --bg: #848f5a;
-  --bg-alt: rgba(40, 46, 18, .10);
-  --card: rgba(240, 233, 214, .94);
+  /* page: dark olive with light text */
+  --bg: #56622f;
+  --bg-alt: rgba(255, 248, 225, .08);
+  --card: rgba(240, 233, 214, .96);
   --card-solid: #efe7d3;
+  --text: #f4eddc;
+  --text-2: #dcd3bb;
+  --text-3: #bdb394;
+  --line: rgba(255, 240, 200, .16);
+  --link: #f0ddb6;
+  --btn: #efe7d3;
+  --btn-hover: #fbf5e6;
+  --btn-text: #1d1408;
+  --nav-bg: rgba(78, 90, 42, .86);
+  --shadow: 0 2px 6px rgba(20,22,8,.12), 0 14px 40px rgba(20,22,8,.22);
+  --shadow-hover: 0 4px 12px rgba(20,22,8,.16), 0 24px 60px rgba(20,22,8,.32);
+  --grad: linear-gradient(90deg, #e8dcbc 0%, #d9b680 50%, #e8dcbc 100%);
+  --glow: radial-gradient(closest-side, rgba(255,240,200,.10), transparent 70%);
+  --radius: 28px;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+/* sand surfaces keep near-black text */
+.case, .card, .plan, .pillar, .sheet-panel, .stack-cloud span, .seg button[aria-pressed="true"] {
   --text: #0b0704;
   --text-2: #2e2116;
-  --text-3: #45382a;
+  --text-3: #5a4836;
   --line: rgba(60, 40, 18, .16);
   --link: #3a2410;
   --btn: #2a1a0e;
   --btn-hover: #3d2715;
   --btn-text: #fdf8ef;
-  --nav-bg: rgba(132, 143, 90, .82);
-  --shadow: 0 2px 6px rgba(70,40,15,.05), 0 12px 40px rgba(70,40,15,.09);
-  --shadow-hover: 0 4px 12px rgba(70,40,15,.08), 0 24px 60px rgba(70,40,15,.16);
-  --grad: linear-gradient(90deg, #232b0e 0%, #3a2714 50%, #232b0e 100%);
-  --glow: radial-gradient(closest-side, rgba(255,248,220,.16), transparent 70%);
-  --radius: 28px;
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
+  --bg-alt: rgba(60, 40, 18, .08);
+  --grad: linear-gradient(90deg, #3a4418 0%, #4a3018 50%, #3a4418 100%);
+  color: var(--text);
 }
 html[lang="he"] { --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Heebo", "Inter", "Helvetica Neue", Arial, sans-serif; }
 
