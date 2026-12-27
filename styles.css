@@ -144,22 +144,30 @@ html[dir="rtl"] .btn-link:hover .chev { transform: scaleX(-1) translateX(3px); }
 .case-result dd { color: var(--text); font-weight: 600; }
 .case .hero-cta { justify-content: flex-start; margin-top: 26px; gap: 22px; }
 .case .btn { font-size: 15px; padding: 11px 20px; }
+.case-top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.case-top .status-pill { margin: 0; }
+.case-icon { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
 .case-media {
-  border: 0; padding: 32px 0 0 32px; margin: 0; cursor: pointer; display: flex; align-items: flex-end;
-  background: linear-gradient(160deg, transparent 20%, color-mix(in srgb, var(--accent) 22%, transparent));
+  border: 0; margin: 0; padding: 36px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, transparent 15%, color-mix(in srgb, var(--accent) 24%, transparent));
 }
-html[dir="rtl"] .case-media { padding: 32px 32px 0 0; }
-.case-media img {
-  width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: top left;
-  border-radius: 14px 0 0 0; box-shadow: 0 -2px 30px rgba(0,0,0,.14); border: 1px solid var(--line); border-bottom: 0; border-right: 0;
+/* whole screenshot, never cropped */
+.case-shot {
+  width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--card-solid);
+  box-shadow: 0 18px 44px -14px rgba(40,25,10,.35);
   transition: transform .6s cubic-bezier(.2,.8,.2,1);
 }
-html[dir="rtl"] .case-media img { border-radius: 0 14px 0 0; border-right: 1px solid var(--line); border-left: 0; }
-.case:hover .case-media img { transform: translateY(-6px); }
-.apps-head { max-width: 1180px; margin: 0 auto 28px; padding: 0 10px; width: 100%; }
+.case-phones { display: flex; gap: clamp(12px, 2vw, 22px); justify-content: center; align-items: center; width: 100%; }
+.case-phones .phone { width: min(44%, 210px); transform: none; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.case-phones .phone img { object-fit: contain; background: #000; }
+.case:hover .case-shot, .case:hover .case-phones .phone { transform: translateY(-6px); }
+.featured { padding: 0 22px 110px; display: block; max-width: 1180px; margin: 0 auto; }
+#featured { display: grid; gap: 24px; }
+.apps-head { margin-bottom: 44px; }
 
 /* ───────── Featured product tiles ───────── */
-.featured { padding: 0 12px; display: grid; gap: 12px; }
 .tile {
   background:
     radial-gradient(ellipse 70% 55% at 50% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
@@ -376,7 +384,6 @@ html[dir="rtl"] .sheet-close { margin: 16px 0 0 16px; }
 }
 @media (max-width: 900px) {
   .case { grid-template-columns: 1fr; }
-  .case-media img { min-height: 0; aspect-ratio: 16 / 10; height: auto; }
 }
 @media (max-width: 860px) {
   .pillars { grid-template-columns: 1fr; }
@@ -398,8 +405,8 @@ html[dir="rtl"] .sheet-close { margin: 16px 0 0 16px; }
   .grid { grid-template-columns: 1fr; }
   .clients { padding: 24px 16px 80px; }
   .case-body { padding: 28px 22px 26px; }
-  .case-media, html[dir="rtl"] .case-media { padding: 22px 22px 0; }
-  .case-media img, html[dir="rtl"] .case-media img { border-radius: 14px 14px 0 0; border: 1px solid var(--line); border-bottom: 0; }
+  .case-media { padding: 22px; }
+  .featured { padding: 0 16px 80px; }
   .me { flex-direction: column; text-align: center; gap: 22px; margin-bottom: 70px; }
   .me h2 { text-align: center !important; }
   .me-photo { width: 120px; height: 120px; font-size: 36px; }

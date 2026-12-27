@@ -19,52 +19,52 @@
     return `<a class="${cls}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
   };
 
-  function renderFeatured() {
-    $("#featured").innerHTML = PROJECTS.filter((p) => p.featured).map((p) => {
-      const c = p[lang];
+  // One card design for client work and own products: story on one side, full (uncropped) media on the other
+  function caseCard(p) {
+    const c = p[lang];
+    let who, rows, ctas;
+    if (p.caseStudy) {
+      const k = p.client[lang];
+      who = `${t("csClient")}: ${k.client}`;
+      rows = [[t("csProblem"), k.problem], [t("csSolution"), k.solution], [t("csResult"), k.result]];
+      ctas = p.links.filter((l) => l.type === "visit");
+    } else {
+      const k = p.story[lang];
+      who = t("csProduct");
+      rows = [[t("csIdea"), k.idea], [t("csBuilt"), k.built], [t("csNow"), k.now]];
       const stores = p.links.filter((l) => l.type === "appStore" || l.type === "googlePlay");
-      const ctas = stores.length ? stores : p.links.slice(0, 1);
-      return `
-      <article class="tile reveal" style="--accent:${p.accent}">
-        <img class="tile-icon" src="${p.icon}" alt="" width="64" height="64">
-        <div class="status-pill" data-s="${p.status}">${esc(t("status")[p.status])}</div>
-        <h2>${esc(c.name)}</h2>
-        <p class="tagline">${esc(c.tagline)}</p>
-        <p class="summary">${esc(c.summary)}</p>
-        <div class="hero-cta">
-          ${ctas.map((l) => linkBtn(l, "btn btn-primary")).join("")}
-          <a class="btn-link" href="#" data-open="${p.id}">${esc(t("learnMore"))} <span class="chev">›</span></a>
-        </div>
-        <div class="phones">
-          ${p.images.slice(0, 3).map((n) => `<div class="phone"><img src="${img(n)}" alt="${esc(c.name)}" loading="lazy"></div>`).join("")}
-        </div>
-      </article>`;
-    }).join("");
-  }
-
-  function renderCases() {
-    $("#cases").innerHTML = PROJECTS.filter((p) => p.caseStudy).map((p) => {
-      const c = p[lang], k = p.client[lang];
-      const visit = p.links.find((l) => l.type === "visit");
-      return `
+      ctas = stores.length ? stores : p.links.slice(0, 1);
+    }
+    const media = p.phone
+      ? `<div class="case-phones">${p.images.slice(0, 2).map((n) => `<div class="phone"><img src="${img(n)}" alt="${esc(c.name)}" loading="lazy"></div>`).join("")}</div>`
+      : `<img class="case-shot" src="${img(p.images[0])}" alt="${esc(c.name)}" loading="lazy">`;
+    return `
       <article class="case reveal" style="--accent:${p.accent}">
         <div class="case-body">
-          <div class="status-pill" data-s="${p.status}">${esc(t("status")[p.status])}</div>
-          <p class="case-client">${esc(t("csClient"))}: ${esc(k.client)}</p>
+          <div class="case-top">
+            ${p.icon ? `<img class="case-icon" src="${p.icon}" alt="" width="44" height="44">` : ""}
+            <div class="status-pill" data-s="${p.status}">${esc(t("status")[p.status])}</div>
+          </div>
+          <p class="case-client">${esc(who)}</p>
           <h3>${esc(c.name)}</h3>
           <dl class="case-story">
-            <div><dt>${esc(t("csProblem"))}</dt><dd>${esc(k.problem)}</dd></div>
-            <div><dt>${esc(t("csSolution"))}</dt><dd>${esc(k.solution)}</dd></div>
-            <div class="case-result"><dt>${esc(t("csResult"))}</dt><dd>${esc(k.result)}</dd></div>
+            ${rows.map(([h, d], i) => `<div${i === 2 ? ' class="case-result"' : ""}><dt>${esc(h)}</dt><dd>${esc(d)}</dd></div>`).join("")}
           </dl>
           <div class="hero-cta">
-            ${visit ? linkBtn(visit, "btn btn-primary") : ""}
+            ${ctas.map((l) => linkBtn(l, "btn btn-primary")).join("")}
             <a class="btn-link" href="#" data-open="${p.id}">${esc(t("learnMore"))} <span class="chev">›</span></a>
           </div>
         </div>
-        <button class="case-media" data-open="${p.id}" aria-label="${esc(c.name)}"><img src="${img(p.images[0])}" alt="" loading="lazy"></button>
+        <button class="case-media${p.phone ? " is-phone" : ""}" data-open="${p.id}" aria-label="${esc(c.name)}">${media}</button>
       </article>`;
-    }).join("");
+  }
+
+  function renderCases() {
+    $("#cases").innerHTML = PROJECTS.filter((p) => p.caseStudy).map(caseCard).join("");
+  }
+
+  function renderFeatured() {
+    $("#featured").innerHTML = PROJECTS.filter((p) => p.featured).map(caseCard).join("");
   }
 
   function renderContact() {
