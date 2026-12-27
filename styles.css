@@ -1,26 +1,26 @@
 /* ───────── Tokens (olive background, sand cards, near-black text) ───────── */
 :root {
-  /* page: dark olive with light text */
-  --bg: #56622f;
-  --bg-alt: rgba(255, 248, 225, .08);
+  /* page: mid olive, as dark as near-black text stays readable on (≥4.5:1) */
+  --bg: #7a8550;
+  --bg-alt: rgba(30, 36, 12, .10);
   --card: rgba(240, 233, 214, .96);
   --card-solid: #efe7d3;
-  --text: #f4eddc;
-  --text-2: #dcd3bb;
-  --text-3: #bdb394;
-  --line: rgba(255, 240, 200, .16);
-  --link: #f0ddb6;
-  --btn: #efe7d3;
-  --btn-hover: #fbf5e6;
-  --btn-text: #1d1408;
-  --nav-bg: rgba(78, 90, 42, .86);
-  --shadow: 0 2px 6px rgba(20,22,8,.12), 0 14px 40px rgba(20,22,8,.22);
-  --shadow-hover: 0 4px 12px rgba(20,22,8,.16), 0 24px 60px rgba(20,22,8,.32);
-  --grad: linear-gradient(90deg, #e8dcbc 0%, #d9b680 50%, #e8dcbc 100%);
-  --glow: radial-gradient(closest-side, rgba(255,240,200,.10), transparent 70%);
+  --text: #0b0704;
+  --text-2: #17100a;
+  --text-3: #241a10;
+  --line: rgba(30, 24, 10, .20);
+  --link: #1f1409;
+  --btn: #2a1a0e;
+  --btn-hover: #3d2715;
+  --btn-text: #fdf8ef;
+  --nav-bg: rgba(116, 128, 74, .88);
+  --shadow: 0 2px 6px rgba(20,22,8,.10), 0 14px 40px rgba(20,22,8,.18);
+  --shadow-hover: 0 4px 12px rgba(20,22,8,.14), 0 24px 60px rgba(20,22,8,.28);
+  --grad: linear-gradient(90deg, #1f2709 0%, #34210f 50%, #1f2709 100%);
+  --glow: radial-gradient(closest-side, rgba(255,240,200,.12), transparent 70%);
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: dark;
+  color-scheme: light;
 }
 /* sand surfaces keep near-black text */
 .case, .card, .plan, .pillar, .sheet-panel, .stack-cloud span, .seg button[aria-pressed="true"] {
