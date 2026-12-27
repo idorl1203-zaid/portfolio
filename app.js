@@ -77,7 +77,8 @@
     $("#hero-talk").target = wa ? "_blank" : "";
     if (CONTACT.calendar) $("#call-link").href = CONTACT.calendar;
     const ph = $("#me-photo");
-    if (CONTACT.photo) { ph.textContent = ""; ph.style.backgroundImage = `url(${CONTACT.photo})`; ph.classList.add("has-img"); }
+    ph.hidden = !CONTACT.photo;
+    if (CONTACT.photo) { ph.style.backgroundImage = `url(${CONTACT.photo})`; ph.classList.add("has-img"); }
   }
 
   function renderGrid() {
