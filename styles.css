@@ -4,9 +4,9 @@
   --bg-alt: rgba(236, 226, 206, .62);
   --card: rgba(255, 251, 244, .84);
   --card-solid: #fbf6ec;
-  --text: #1e130b;
-  --text-2: #574131;
-  --text-3: #7f6b56;
+  --text: #140b05;
+  --text-2: #47321f;
+  --text-3: #6c5743;
   --line: rgba(80, 50, 25, .12);
   --link: #7a4f2c;
   --btn: #6e4527;
@@ -22,7 +22,7 @@
   --iris-mid: #e6d3b3;
   --iris-ring: #e7e7d0;
   --iris-rim: #f5f3ea;
-  --iris-fiber: rgba(110, 70, 35, .028);
+  --iris-fiber: rgba(110, 70, 35, .014);
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -33,24 +33,24 @@
     --bg-alt: rgba(40, 34, 24, .6);
     --card: rgba(36, 30, 21, .86);
     --card-solid: #241e15;
-    --text: #e4d8c3;
-    --text-2: #ad9a7e;
-    --text-3: #8a7962;
+    --text: #c4b193;
+    --text-2: #93805f;
+    --text-3: #7a6a52;
     --line: rgba(240, 210, 160, .11);
-    --link: #c9a070;
-    --btn: #b5885c;
-    --btn-hover: #c2966a;
-    --btn-text: #21150b;
+    --link: #b38858;
+    --btn: #9c7048;
+    --btn-hover: #ab7d53;
+    --btn-text: #1a0f06;
     --nav-bg: rgba(26, 24, 16, .72);
     --shadow: 0 0 0 1px rgba(240,210,160,.08);
     --shadow-hover: 0 0 0 1px rgba(217,180,138,.24), 0 24px 60px rgba(0,0,0,.6);
-    --grad: linear-gradient(90deg, #9aa96c 0%, #b58c62 38%, #c49a6e 50%, #b58c62 62%, #9aa96c 100%);
+    --grad: linear-gradient(90deg, #7f8d55 0%, #9a7149 38%, #a87d52 50%, #9a7149 62%, #7f8d55 100%);
     --glow: radial-gradient(closest-side, rgba(180,120,70,.20), rgba(150,160,100,.08) 55%, transparent);
     --iris-core: #3e2a1a;
     --iris-mid: #2f2618;
     --iris-ring: #252519;
     --iris-rim: #1c1b13;
-    --iris-fiber: rgba(240, 200, 150, .016);
+    --iris-fiber: rgba(240, 200, 150, .008);
     color-scheme: dark;
   }
 }
@@ -76,8 +76,8 @@ body::after {
   background:
     repeating-conic-gradient(from 3deg at 50% 46%, var(--iris-fiber) 0deg .6deg, transparent .6deg 2.3deg),
     repeating-conic-gradient(from 0deg at 50% 46%, transparent 0deg 3.1deg, var(--iris-fiber) 3.1deg 3.5deg, transparent 3.5deg 5.3deg);
-  -webkit-mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 6%, #000 26%, #000 48%, transparent 80%);
-          mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 6%, #000 26%, #000 48%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 14%, #000 34%, #000 50%, transparent 80%);
+          mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 14%, #000 34%, #000 50%, transparent 80%);
 }
 img { display: block; max-width: 100%; }
 a { color: var(--link); text-decoration: none; }
