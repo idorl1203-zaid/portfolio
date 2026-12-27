@@ -8,7 +8,7 @@
   --text-2: #2e2116;
   --text-3: #574535;
   --line: rgba(80, 50, 25, .12);
-  --link: #5a3a1e;
+  --link: #3a2410;
   --btn: #2a1a0e;
   --btn-hover: #3d2715;
   --btn-text: #fdf8ef;
@@ -18,8 +18,8 @@
   --grad: linear-gradient(90deg, #4f5d2c 0%, #5e3f24 38%, #3e2614 50%, #5e3f24 62%, #4f5d2c 100%);
   --glow: radial-gradient(closest-side, rgba(150,100,60,.22), rgba(190,160,110,.14) 55%, transparent);
   /* the iris: warm brown pupil-side core, honey ring, light sage-ivory rim */
-  --iris-core: #d3b08a;
-  --iris-mid: #e6d3b3;
+  --iris-core: #b4895e;
+  --iris-mid: #d4b890;
   --iris-ring: #b4ba88;
   --iris-rim: #5c6b34;
   --iris-fiber: rgba(110, 70, 35, .014);
