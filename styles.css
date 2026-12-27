@@ -1,6 +1,6 @@
 /* ───────── Tokens (iris palette: pale sage rim → honey hazel → warm brown core) ───────── */
 :root {
-  --bg: #f3efe3;
+  --bg: #5c6b34;
   --bg-alt: rgba(236, 226, 206, .62);
   --card: rgba(255, 251, 244, .84);
   --card-solid: #fbf6ec;
@@ -20,9 +20,10 @@
   /* the iris: warm brown pupil-side core, honey ring, light sage-ivory rim */
   --iris-core: #d3b08a;
   --iris-mid: #e6d3b3;
-  --iris-ring: #e7e7d0;
-  --iris-rim: #f5f3ea;
+  --iris-ring: #b4ba88;
+  --iris-rim: #5c6b34;
   --iris-fiber: rgba(110, 70, 35, .014);
+  --iris-w: 66%; --iris-h: 62%;
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -41,7 +42,7 @@ body {
 /* Fixed iris behind everything: light at the edges, browner toward the centre */
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background: radial-gradient(ellipse 62% 58% at 50% 46%, var(--iris-core) 0%, var(--iris-mid) 36%, var(--iris-ring) 66%, var(--iris-rim) 100%);
+  background: radial-gradient(ellipse var(--iris-w) var(--iris-h) at 50% 46%, var(--iris-core) 0%, var(--iris-mid) 36%, var(--iris-ring) 68%, var(--iris-rim) 100%);
 }
 body::after {
   /* faint, irregular iris fibres — only in the ring, fading out at the core and the rim */
@@ -331,6 +332,7 @@ html[dir="rtl"] .sheet-close { margin: 16px 0 0 16px; }
   .sheet-cols { grid-template-columns: 1fr; gap: 28px; }
 }
 @media (max-width: 600px) {
+  :root { --iris-w: 115%; --iris-h: 72%; }
   .nav-links { display: none; }
   .seg { margin-inline-start: auto; }
   .hero { padding: 80px 16px 64px; }
