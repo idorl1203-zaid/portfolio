@@ -4,18 +4,18 @@
   --bg-alt: rgba(236, 226, 206, .62);
   --card: rgba(255, 251, 244, .84);
   --card-solid: #fbf6ec;
-  --text: #140b05;
-  --text-2: #47321f;
-  --text-3: #6c5743;
+  --text: #0b0704;
+  --text-2: #2e2116;
+  --text-3: #574535;
   --line: rgba(80, 50, 25, .12);
-  --link: #7a4f2c;
-  --btn: #6e4527;
-  --btn-hover: #82532f;
+  --link: #5a3a1e;
+  --btn: #2a1a0e;
+  --btn-hover: #3d2715;
   --btn-text: #fdf8ef;
   --nav-bg: rgba(243, 239, 227, .72);
   --shadow: 0 2px 6px rgba(70,40,15,.05), 0 12px 40px rgba(70,40,15,.09);
   --shadow-hover: 0 4px 12px rgba(70,40,15,.08), 0 24px 60px rgba(70,40,15,.16);
-  --grad: linear-gradient(90deg, #7f9152 0%, #96683f 38%, #6e4527 50%, #96683f 62%, #7f9152 100%);
+  --grad: linear-gradient(90deg, #4f5d2c 0%, #5e3f24 38%, #3e2614 50%, #5e3f24 62%, #4f5d2c 100%);
   --glow: radial-gradient(closest-side, rgba(150,100,60,.22), rgba(190,160,110,.14) 55%, transparent);
   /* the iris: warm brown pupil-side core, honey ring, light sage-ivory rim */
   --iris-core: #d3b08a;
@@ -26,33 +26,6 @@
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1a1810;
-    --bg-alt: rgba(40, 34, 24, .6);
-    --card: rgba(36, 30, 21, .86);
-    --card-solid: #241e15;
-    --text: #c4b193;
-    --text-2: #93805f;
-    --text-3: #7a6a52;
-    --line: rgba(240, 210, 160, .11);
-    --link: #b38858;
-    --btn: #9c7048;
-    --btn-hover: #ab7d53;
-    --btn-text: #1a0f06;
-    --nav-bg: rgba(26, 24, 16, .72);
-    --shadow: 0 0 0 1px rgba(240,210,160,.08);
-    --shadow-hover: 0 0 0 1px rgba(217,180,138,.24), 0 24px 60px rgba(0,0,0,.6);
-    --grad: linear-gradient(90deg, #7f8d55 0%, #9a7149 38%, #a87d52 50%, #9a7149 62%, #7f8d55 100%);
-    --glow: radial-gradient(closest-side, rgba(180,120,70,.20), rgba(150,160,100,.08) 55%, transparent);
-    --iris-core: #3e2a1a;
-    --iris-mid: #2f2618;
-    --iris-ring: #252519;
-    --iris-rim: #1c1b13;
-    --iris-fiber: rgba(240, 200, 150, .008);
-    color-scheme: dark;
-  }
 }
 html[lang="he"] { --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Heebo", "Inter", "Helvetica Neue", Arial, sans-serif; }
 
