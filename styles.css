@@ -1,29 +1,22 @@
-/* ───────── Tokens (iris palette: pale sage rim → honey hazel → warm brown core) ───────── */
+/* ───────── Tokens (olive background, sand cards, near-black text) ───────── */
 :root {
-  --bg: #4f5d2c;
-  --bg-alt: rgba(214, 198, 166, .55);
-  --card: rgba(234, 222, 198, .86);
-  --card-solid: #e8dbc1;
+  --bg: #848f5a;
+  --bg-alt: rgba(40, 46, 18, .10);
+  --card: rgba(240, 233, 214, .94);
+  --card-solid: #efe7d3;
   --text: #0b0704;
   --text-2: #2e2116;
-  --text-3: #574535;
+  --text-3: #45382a;
   --line: rgba(60, 40, 18, .16);
   --link: #3a2410;
   --btn: #2a1a0e;
   --btn-hover: #3d2715;
   --btn-text: #fdf8ef;
-  --nav-bg: rgba(196, 190, 150, .78);
+  --nav-bg: rgba(132, 143, 90, .82);
   --shadow: 0 2px 6px rgba(70,40,15,.05), 0 12px 40px rgba(70,40,15,.09);
   --shadow-hover: 0 4px 12px rgba(70,40,15,.08), 0 24px 60px rgba(70,40,15,.16);
-  --grad: linear-gradient(90deg, #4f5d2c 0%, #5e3f24 38%, #3e2614 50%, #5e3f24 62%, #4f5d2c 100%);
-  --glow: radial-gradient(closest-side, rgba(150,100,60,.22), rgba(190,160,110,.14) 55%, transparent);
-  /* the iris: warm brown pupil-side core, honey ring, light sage-ivory rim */
-  --iris-core: #a27852;
-  --iris-mid: #c2a379;
-  --iris-ring: #98a26c;
-  --iris-rim: #4f5d2c;
-  --iris-fiber: rgba(110, 70, 35, .014);
-  --iris-w: 66%; --iris-h: 62%;
+  --grad: linear-gradient(90deg, #232b0e 0%, #3a2714 50%, #232b0e 100%);
+  --glow: radial-gradient(closest-side, rgba(255,248,220,.16), transparent 70%);
   --radius: 28px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Heebo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -39,25 +32,12 @@ body {
   letter-spacing: -.01em; -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-/* Fixed iris behind everything: light at the edges, browner toward the centre */
-body::before {
-  content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background: radial-gradient(ellipse var(--iris-w) var(--iris-h) at 50% 46%, var(--iris-core) 0%, var(--iris-mid) 36%, var(--iris-ring) 68%, var(--iris-rim) 100%);
-}
-body::after {
-  /* faint, irregular iris fibres — only in the ring, fading out at the core and the rim */
-  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-conic-gradient(from 3deg at 50% 46%, var(--iris-fiber) 0deg .6deg, transparent .6deg 2.3deg),
-    repeating-conic-gradient(from 0deg at 50% 46%, transparent 0deg 3.1deg, var(--iris-fiber) 3.1deg 3.5deg, transparent 3.5deg 5.3deg);
-  -webkit-mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 14%, #000 34%, #000 50%, transparent 80%);
-          mask-image: radial-gradient(ellipse 60% 56% at 50% 46%, transparent 14%, #000 34%, #000 50%, transparent 80%);
-}
 img { display: block; max-width: 100%; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 h1, h2, h3 { margin: 0; letter-spacing: -.025em; line-height: 1.07; font-weight: 700; }
 p { margin: 0; }
+[hidden] { display: none !important; }
 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 8px; }
 
@@ -392,7 +372,6 @@ html[dir="rtl"] .sheet-close { margin: 16px 0 0 16px; }
   .sheet-cols { grid-template-columns: 1fr; gap: 28px; }
 }
 @media (max-width: 600px) {
-  :root { --iris-w: 115%; --iris-h: 72%; }
   .nav-links { display: none; }
   .seg { margin-inline-start: auto; }
   .hero { padding: 80px 16px 64px; }
