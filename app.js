@@ -1,5 +1,5 @@
 (() => {
-  const { I18N, CATEGORIES, PROJECTS } = window;
+  const { I18N, PROJECTS, SERVICES, CONTACT } = window;
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -9,7 +9,6 @@
   };
 
   let lang = store.get("lang") || ((navigator.language || "").startsWith("he") ? "he" : "en");
-  let filter = "all";
   let reveal;
 
   const t = (k) => I18N[lang][k];
@@ -43,20 +42,49 @@
     }).join("");
   }
 
-  function renderFilters() {
-    const used = new Set(PROJECTS.filter((p) => !p.featured).flatMap((p) => p.cats));
-    const cats = [{ id: "all", he: t("all"), en: t("all") }, ...CATEGORIES.filter((c) => used.has(c.id))];
-    $("#filters").innerHTML = cats.map((c) =>
-      `<button class="chip" role="tab" data-filter="${c.id}" aria-selected="${c.id === filter}">${esc(c[lang])}</button>`
-    ).join("");
+  function renderCases() {
+    $("#cases").innerHTML = PROJECTS.filter((p) => p.caseStudy).map((p) => {
+      const c = p[lang], k = p.client[lang];
+      const visit = p.links.find((l) => l.type === "visit");
+      return `
+      <article class="case reveal" style="--accent:${p.accent}">
+        <div class="case-body">
+          <div class="status-pill" data-s="${p.status}">${esc(t("status")[p.status])}</div>
+          <p class="case-client">${esc(t("csClient"))}: ${esc(k.client)}</p>
+          <h3>${esc(c.name)}</h3>
+          <dl class="case-story">
+            <div><dt>${esc(t("csProblem"))}</dt><dd>${esc(k.problem)}</dd></div>
+            <div><dt>${esc(t("csSolution"))}</dt><dd>${esc(k.solution)}</dd></div>
+            <div class="case-result"><dt>${esc(t("csResult"))}</dt><dd>${esc(k.result)}</dd></div>
+          </dl>
+          <div class="hero-cta">
+            ${visit ? linkBtn(visit, "btn btn-primary") : ""}
+            <a class="btn-link" href="#" data-open="${p.id}">${esc(t("learnMore"))} <span class="chev">›</span></a>
+          </div>
+        </div>
+        <button class="case-media" data-open="${p.id}" aria-label="${esc(c.name)}"><img src="${img(p.images[0])}" alt="" loading="lazy"></button>
+      </article>`;
+    }).join("");
+  }
+
+  function renderContact() {
+    const wa = CONTACT.whatsapp ? `https://wa.me/${CONTACT.whatsapp}` : "";
+    for (const id of ["#wa-link", "#svc-wa"]) { const el = $(id); el.hidden = !wa; if (wa) el.href = wa; }
+    const cal = $("#cal-link"); cal.hidden = !CONTACT.calendar; if (CONTACT.calendar) cal.href = CONTACT.calendar;
+    // WhatsApp becomes the main action when it exists; email steps back
+    $("#mail-link").className = wa ? "btn btn-ghost" : "btn btn-primary";
+    $("#hero-talk").href = wa || "#contact";
+    $("#hero-talk").target = wa ? "_blank" : "";
+    if (CONTACT.calendar) $("#call-link").href = CONTACT.calendar;
+    const ph = $("#me-photo");
+    if (CONTACT.photo) { ph.textContent = ""; ph.style.backgroundImage = `url(${CONTACT.photo})`; ph.classList.add("has-img"); }
   }
 
   function renderGrid() {
-    $("#grid").innerHTML = PROJECTS.filter((p) => !p.featured).map((p) => {
+    $("#grid").innerHTML = PROJECTS.filter((p) => p.lab).map((p) => {
       const c = p[lang];
-      const hidden = filter !== "all" && !p.cats.includes(filter);
       return `
-      <button class="card reveal${hidden ? " hidden" : ""}" data-open="${p.id}" style="--accent:${p.accent}" aria-label="${esc(c.name)}">
+      <button class="card reveal" data-open="${p.id}" style="--accent:${p.accent}" aria-label="${esc(c.name)}">
         <div class="card-body">
           <div class="status-pill" data-s="${p.status}">${esc(t("status")[p.status])}</div>
           <h3>${esc(c.name)}</h3>
@@ -82,14 +110,14 @@
       <article class="plan reveal${s.featured ? " plan-hi" : ""}">
         <h3>${esc(c.name)}</h3>
         <p class="plan-tag">${esc(c.tagline)}</p>
-        <p class="plan-time">${esc(c.time)}</p>
+        <p class="plan-time">${esc(c.time)}${s.priceFrom ? ` · <b>${esc(t("priceFrom"))}${s.priceFrom.toLocaleString("he-IL")} ₪</b>` : ""}</p>
         <ul class="hl">${c.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
         ${proof}
       </article>`;
     }).join("");
     $("#steps").innerHTML = SERVICES.steps[lang].map(([h, d], i) =>
       `<li><span class="step-n">${i + 1}</span><h4>${esc(h)}</h4><p>${esc(d)}</p></li>`).join("");
-    $("#call-link").href = "https://mail.google.com/mail/?view=cm&fs=1&to=idorl1203@gmail.com&su=" + encodeURIComponent(t("svcCallSubject"));
+    $("#call-link").href = `https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT.email}&su=` + encodeURIComponent(t("svcCallSubject"));
   }
 
   function renderStack() {
@@ -109,10 +137,11 @@
 
   function render() {
     applyStatic();
+    renderCases();
     renderFeatured();
-    renderFilters();
     renderGrid();
     renderServices();
+    renderContact();
     renderStack();
     observe();
     if (openId) openSheet(openId, true);
@@ -175,17 +204,6 @@
     const open = e.target.closest("[data-open]");
     if (open) { e.preventDefault(); openSheet(open.dataset.open); return; }
     if (e.target.closest("[data-close]")) { closeSheet(); return; }
-    const chip = e.target.closest("[data-filter]");
-    if (chip) {
-      filter = chip.dataset.filter;
-      document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-selected", String(c === chip)));
-      document.querySelectorAll(".card").forEach((card) => {
-        const p = PROJECTS.find((x) => x.id === card.dataset.open);
-        card.classList.toggle("hidden", filter !== "all" && !p.cats.includes(filter));
-        card.classList.add("in");
-      });
-      return;
-    }
     const lb = e.target.closest(".seg button");
     if (lb && lb.dataset.lang !== lang) { lang = lb.dataset.lang; store.set("lang", lang); render(); }
   });
