@@ -120,7 +120,7 @@ window.PROJECTS = [
         problem: "Running the home was spread across WhatsApp, spreadsheets and documents — events, volunteers, soldiers’ paperwork and expenses, each in a different place.",
         solution: "One system with roles for soldiers, volunteers and staff: events, scheduling, requests, documents and contracts — plus a direct bank connection.",
         result: "Every morning bank transactions sync and land in the right budget lines — no manual entry, one picture for management." },
-    }, accent: "#c9775a",
+    }, accent: "#ff9f0a",
     images: ["pichman-1", "pichman-2"],
     stack: ["Next.js 16", "React 19", "Supabase", "Row-Level Security", "Tailwind v4"],
     links: [
@@ -164,7 +164,7 @@ window.PROJECTS = [
         problem: "A beautiful landing page, but every booking, cancellation and payment went through manual messages.",
         solution: "A site with class and pass booking, a client area, a studio CRM and an edit mode where she changes the site herself.",
         result: "Clients book and cancel on their own; Shayhen manages payments and content without calling a developer." },
-    }, accent: "#a0705a",
+    }, accent: "#bf5af2",
     images: ["shayzen-1", "shayzen-2"],
     stack: ["Next.js 16", "React 19", "Supabase Postgres", "three.js", "Vercel"],
     links: [{ type: "visit", url: "https://shayzen-yoga.vercel.app" }],
@@ -204,7 +204,7 @@ window.PROJECTS = [
         built: "A 17-chapter map-based path, pattern recognition on 487 real charts, a trading simulator and quests — in Hebrew and English.",
         now: "Live on the App Store and Google Play, and on the web — with progress synced across every device." },
     },
-    icon: "assets/img/icon-investiq.webp", accent: "#7f9a35",
+    icon: "assets/img/icon-investiq.webp", accent: "#30d158",
     images: ["investiq-1", "investiq-2", "investiq-3", "investiq-4"],
     stack: ["Next.js 16", "React 19", "Capacitor", "Clerk", "Neon Postgres", "Drizzle", "Tailwind v4"],
     links: [
@@ -248,7 +248,7 @@ window.PROJECTS = [
         built: "Guided day planning with automatic arrival times, a live map with ETA, one-tap navigation and student & test management.",
         now: "Live on the App Store, with fully automated builds, submission and updates." },
     },
-    icon: "assets/img/icon-codrive.webp", accent: "#8a8a3c",
+    icon: "assets/img/icon-codrive.webp", accent: "#0a84ff",
     images: ["codrive-1", "codrive-2", "codrive-3"],
     stack: ["Expo SDK 56", "React Native", "TypeScript", "Supabase", "Apple Maps", "Google Directions"],
     links: [{ type: "appStore", url: "https://apps.apple.com/app/id6805952509" }],
@@ -279,7 +279,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "stock", lab: true, cats: ["trading", "agents"], status: "local", accent: "#b39466",
+    id: "stock", lab: true, cats: ["trading", "agents"], status: "local", accent: "#64d2ff",
     images: ["stock-1", "stock-2"],
     stack: ["Next.js 16", "Claude Sonnet (vision)", "Clerk", "Upstash Redis", "Yahoo Finance", "Brave Search"],
     links: [{ type: "github", url: GH + "stock-analyzer" }],
@@ -308,7 +308,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "dirabot", lab: true, cats: ["agents"], status: "local", accent: "#a5582a",
+    id: "dirabot", lab: true, cats: ["agents"], status: "local", accent: "#ff375f",
     images: ["dirabot-1"],
     stack: ["Python", "Playwright", "FastAPI", "WebSocket", "SQLite", "Gemini", "Telegram Bot"],
     links: [{ type: "github", url: GH + "dirabot" }],
@@ -337,7 +337,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "crm", lab: true, cats: ["agents", "web"], status: "local", accent: "#6b7a2a",
+    id: "crm", lab: true, cats: ["agents", "web"], status: "local", accent: "#5e5ce6",
     images: ["crm-1"],
     stack: ["Next.js 16", "Google Places API", "Gemini", "Neon Postgres", "Resend", "Twilio"],
     links: [{ type: "github", url: GH + "digitech-crm" }],
@@ -366,7 +366,7 @@ window.PROJECTS = [
     },
   },
   {
-    id: "trader", lab: true, cats: ["trading", "agents"], status: "cloud", accent: "#9aab5e",
+    id: "trader", lab: true, cats: ["trading", "agents"], status: "cloud", accent: "#ffd60a",
     images: ["trader-1"],
     stack: ["Claude Opus & Sonnet", "Claude Code Routines", "Python", "Alpaca API", "GitHub Actions", "Telegram"],
     links: [],
