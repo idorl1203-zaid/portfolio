@@ -75,6 +75,18 @@ p { margin: 0; }
 .brand { color: var(--text); font-weight: 600; font-size: 19px; letter-spacing: -.02em; }
 .brand:hover { text-decoration: none; }
 .brand-hi { background: linear-gradient(135deg, #0a84ff, #5e5ce6 55%, #bf5af2); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+.brand { position: relative; }
+.brand-hi[data-tip] { position: relative; }
+.brand-hi[data-tip]::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 8px); left: 50%;
+  transform: translate(-50%, -4px); white-space: nowrap; pointer-events: none;
+  padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0;
+  color: #fff; -webkit-text-fill-color: #fff;
+  background: linear-gradient(135deg, #0a84ff, #5e5ce6 55%, #bf5af2);
+  box-shadow: 0 8px 24px -8px rgba(94, 92, 230, .6);
+  opacity: 0; transition: opacity .2s ease, transform .2s ease;
+}
+.brand:hover .brand-hi::after, .brand:focus-visible .brand-hi::after { opacity: 1; transform: translate(-50%, 0); }
 .nav-links { display: flex; gap: 24px; margin-inline-start: auto; }
 .nav-links a { color: var(--text); opacity: .8; font-size: 13px; }
 .nav-links a:hover { opacity: 1; text-decoration: none; }
