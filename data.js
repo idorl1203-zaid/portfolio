@@ -1,7 +1,7 @@
 // Portfolio content — every user-facing string has he + en.
 window.I18N = {
   he: {
-    brand: "עידו רפאל",
+    brand: "Rafael solution",
     navWork: "עבודות", navServices: "שירותים", navAbout: "אודות", navContact: "צור קשר",
     svcTitle: "שירותים לעסקים.",
     svcSub: "לעסקי שירות שחיים מלידים ומתורים — קליניקות, סטודיואים, מאמנים ונותני שירות. פחות פניות שנופלות בין הכיסאות, פחות וואטסאפ ידני, יותר זמן לעבודה עצמה.",
@@ -27,14 +27,14 @@ window.I18N = {
     contactTitle: 'יש לך רעיון?<br><span class="grad">בוא נבנה אותו.</span>',
     contactLead: "פתוח לפרויקטים חדשים. ספר לי מה העסק שלך צריך.",
     contactMail: "שליחת מייל", pdf: "הורדת PDF",
-    footer: "עוצב ונבנה על ידי עידו רפאל",
+    footer: "עוצב ונבנה על ידי Rafael solution",
     all: "הכול", learnMore: "פרטים נוספים", live: "חי", private: "קוד פרטי — זמין לפי בקשה",
     showcase: "ריפו תצוגה", highlights: "מה בפנים", stackLabel: "טכנולוגיות",
     visit: "לאתר", github: "קוד ב-GitHub", appStore: "App Store", googlePlay: "Google Play",
     status: { live: "חי", store: "בחנויות", local: "רץ מקומית", cloud: "רץ בענן", dev: "בפיתוח" },
   },
   en: {
-    brand: "Ido Rafael",
+    brand: "Rafael solution",
     navWork: "Work", navServices: "Services", navAbout: "About", navContact: "Contact",
     svcTitle: "Services for businesses.",
     svcSub: "For service businesses that run on leads and appointments — clinics, studios, coaches and service providers. Fewer leads slipping through, less manual WhatsApp, more time for the actual work.",
@@ -60,7 +60,7 @@ window.I18N = {
     contactTitle: 'Got an idea?<br><span class="grad">Let’s build it.</span>',
     contactLead: "Open to new projects. Tell me what your business needs.",
     contactMail: "Email me", pdf: "Download PDF",
-    footer: "Designed and built by Ido Rafael",
+    footer: "Designed and built by Rafael solution",
     all: "All", learnMore: "Learn more", live: "Live", private: "Private code — available on request",
     showcase: "Showcase repo", highlights: "Highlights", stackLabel: "Built with",
     visit: "Visit site", github: "Code on GitHub", appStore: "App Store", googlePlay: "Google Play",

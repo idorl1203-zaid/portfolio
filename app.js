@@ -133,7 +133,7 @@
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
     document.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     $("#pdf-link").href = `Ido-Rafael-Portfolio-${lang.toUpperCase()}.pdf`;
-    document.title = lang === "he" ? "עידו רפאל — פורטפוליו" : "Ido Rafael — Portfolio";
+    document.title = lang === "he" ? "Rafael solution — פורטפוליו" : "Rafael solution — Portfolio";
   }
 
   function render() {
