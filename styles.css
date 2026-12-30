@@ -74,6 +74,7 @@ p { margin: 0; }
 }
 .brand { color: var(--text); font-weight: 600; font-size: 19px; letter-spacing: -.02em; }
 .brand:hover { text-decoration: none; }
+.brand-hi { background: linear-gradient(135deg, #0a84ff, #5e5ce6 55%, #bf5af2); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
 .nav-links { display: flex; gap: 24px; margin-inline-start: auto; }
 .nav-links a { color: var(--text); opacity: .8; font-size: 13px; }
 .nav-links a:hover { opacity: 1; text-decoration: none; }
